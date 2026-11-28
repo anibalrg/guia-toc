@@ -21,23 +21,23 @@ En España, en el caso de la sanidad pública, se debe acudir primero a la atenc
 
 ### ¿En qué consiste la terapia?
 
-La **terapia cognitivo-conductual (TCC)** se basa en que pensamientos, emociones y comportamientos están interconectados. Su objetivo principal no es erradicar los pensamientos intrusivos —los cuales son inevitables—, sino cambiar el significado negativo que se les atribuye y modificar la manera en que se reacciona ante ellos.
+La **terapia cognitivo-conductual (TCC)** se basa en la idea de que pensamientos, emociones y comportamientos están interconectados. Su objetivo principal no es erradicar los pensamientos intrusivos —los cuales son inevitables—, sino cambiar el significado negativo que se les atribuye y modificar la manera en que se reacciona ante ellos.
 
-Dentro de la TCC, la **exposición y prevención de respuesta (EPR)** es una técnica conductual estructurada en dos partes: **exposición** y **prevención de respuesta**. La exposición consiste en enfrentarse a las situaciones, objetos o pensamientos que desencadenan ansiedad o temor. Mientras que la prevención de respuesta** consiste en evitar conscientemente las compulsiones para neutralizar la ansiedad o evitar el peligro percibido.
+Dentro de la TCC, la **exposición y prevención de respuesta (EPR)** es una técnica conductual estructurada en dos partes: **exposición** y **prevención de respuesta**. La exposición consiste en enfrentarse a las situaciones, objetos o pensamientos que desencadenan ansiedad o temor. Mientras que la prevención de respuesta consiste en evitar conscientemente las compulsiones para neutralizar la ansiedad o evitar el peligro percibido.
 
 En lugar de solo soportar el malestar, el paciente pone a prueba la veracidad de sus miedos obsesivos y comprueba que las consecuencias temidas no se cumplen y que la ansiedad disminuye por sí sola mediante la repetición (**habituación**). Para hacerlo manejable, este trabajo se realiza de forma **jerárquica** y **progresiva**, comenzando por situaciones que generan una ansiedad tolerable y avanzando gradualmente hacia los retos más difíciles, es decir, aquellos que generan más ansiedad.
 
-Durante el tratamiento, uno de los mayores desafíos es la ansiedad que genera la indicación de "no realizar rituales" o "no evitar". Para ayudar a tolerar el malestar sin ceder a la compulsión se han desarrollado modelos que abordan esto. Dos de los más conocidos son los descritos por [Claire Weekes](/personas/#claire-weekes) y [Jeffrey Schwartz](/personas/#jeffrey-schwartz) respectivamente.
+Durante el tratamiento, uno de los mayores desafíos es la ansiedad que genera no poder realizar rituales no evitaciones. Para ayudar a tolerarlo sin ceder a la compulsión se han desarrollado modelos o técnicas que abordan esto. Dos de los más conocidos son los descritos por [Claire Weekes](/personas/#claire-weekes) y [Jeffrey Schwartz](/personas/#jeffrey-schwartz) respectivamente.
 
 ####  Los cuatro pasos de Claire  Weekes
-[Claire Weekes](/personas/#claire-weekes) fue la primera persona en estudiar los ataque de ansiedad, ella misma los sufría. Describió su método en su libro *Hope and Help for Your Nerves* (Esperanza y ayuda para tus nervios) y constaba de cuatro pasos:
+[Claire Weekes](/personas/#claire-weekes) fue una de las pioneras en el estudio de la ansieda —ella  misma los sufría. Describió su método en su libro *Hope and Help for Your Nerves* (Esperanza y ayuda para tus nervios) y constaba de cuatro pasos:
 1. **Afrontar**: enfrentar las sensaciones, no huir de ellas.
 2. **Aceptar**: dejar de luchar contra el malestar físico o los pensamientos intrusivos y permitir que la emoción ocurra. Según Weekes, , así se evitaba el «segundo miedo», es decir, el miedo al propio miedo.
 3. **Flotar**: relajar el cuerpo y evitar la rigidez mental. Es como la analogía del junco que se dobla con el viento, en lugar de resitirlo.
 4. **Dejar pasar el tiempo**: Tener paciencia y tratar de no deseperarse, porque la habituación lleva tiempo, no es lineal y los retrocesos o recaídas forman parte del proceso.
 
 #### Los cuatro pasos de Jeffrey Schwartz
-[Jeffrey Schwartz](/personas/#jeffrey-schwartz) desarrolló una metodología neurocognitiva basada en la atención plena (*mindfullness*) diseñada para cambiar los circuitos neuronales en el TOC. Lo describió en su libro *Brain Lock*([Desbloquea tu cerebro]({{% relref "/recursos/#book-desbloquea-tu-cerebro" %}})):
+[Jeffrey Schwartz](/personas/#jeffrey-schwartz) desarrolló en los años 80 una metodología neurocognitiva basada en la atención plena (*mindfullness*) diseñada para cambiar los circuitos neuronales en el TOC. Lo describió en su libro *Brain Lock*([Desbloquea tu cerebro]({{% relref "/recursos/#book-desbloquea-tu-cerebro" %}})):
 1. **Reetiquetar**: reconocer la obsesión o pensamiento intrusivo por lo que es: es el TOC, un pesamiento obsesivo, no una amenaza real.
 2. **Reatribuir**: desvincular el pensamiento de la propia personalidad o responsabilidad («No soy yo, es mi TOC»).
 3. **Reenfocar**: redirigir la atención a una actividad agradable o constructiva, aunque la ansiedad permanezca.
