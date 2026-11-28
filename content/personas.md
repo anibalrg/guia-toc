@@ -171,11 +171,12 @@ Ha publicado multitud de libros y cientos de artículos sobre el TOC y los trast
 Psicólogo pionero por su trabajo en la terapia cognitivo-conductual, la comprensión del TOC —es uno de los creadores del modelo cognitivo del TOC— y los trastornos de ansiedad. Ha contribuido a perfeccionar el enfoque de la TCC para el tratamiento del TOC. Creador de conceptos como: *ritual mental*, *reaseguración*, *comprobación compulsiva* y otros.
 
 
-### [Jeffrey M. Schwartz](https://en.wikipedia.org/wiki/Jeffrey_M._Schwartz) [EN]
+### [Jeffrey M. Schwartz](https://jeffreymschwartz.com/) [EN]
 
-Uno de los psiquiatras especializado en TOC más conocidos.
+Es un psiquiatra experto en neuroplasticidad cerebral y uno de los pioneros en el estudio del TOC. Para ello, se basó en la idea de que la mente puede modificar la química y el funcionamiento cerebral. Es investigador de la *Universidad de California en Los Ángeles* (*UCLA*).
 * Creador de los conocidos como **Los cuatro pasos**: reetiquetar, reatribuir, reenfocar y reevaluar.
-* Autor del famoso libro [Desbloquea tu cerebro]({{% relref "/recursos/#book-desbloquea-tu-cerebro" %}}).
+* Autor de uno de los libros más famosos sobre el TOC: [*Brain Lock: Free Yourself from OCD*, Desbloquea tu cerebro: libérate del comportamiento obsesivo-compulsivo]({{% relref "/recursos/#book-desbloquea-tu-cerebro" %}}).
+* Otros libros de los que es autor: *The Mind and the Brain*, *Neuroplasticity and the Power of Mental Force*, *You Are Not Your Brain*. 
 
 
 ### Carles Soriano-Mas
@@ -186,7 +187,11 @@ Investigador y profesor asociado especializado en neuroimagen, neuropsicoloǵía
 * Investigador asociada del Centro de Investigación Biomédica en Red en Salud Mental (CIBERSAM) del Ministerio de Economía y Competividad.
 
 
-<!-- ### David Veale -->
+### David Veale
+
+Psiquiátra especializado en TOC y trastornos relacionados 
+* Consultor de psiquiatría en {{< term TCC >}} en el *Centre for Anxiety Disorders and Trauma* del Maudsley Hospital y en la Unidad Residencial de Trastornos de la Ansiedad del Bethelen Royal Hospital de Londres, donde dirige un servicio ambulatorio y residencial para personas con TOC y {{< term TDC >}}
+* Profesor 
 
 
 ### [Claire Weekes](https://en.wikipedia.org/wiki/Claire_Weekes) [EN]
