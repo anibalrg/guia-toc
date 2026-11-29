@@ -9,6 +9,7 @@ tmp/
 
 *.log
 
+_vendor/
 
 # Hugo build output
 public/
