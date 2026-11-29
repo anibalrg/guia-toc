@@ -90,6 +90,21 @@ A veces estamos un poco perdidos en cuanto a qué podemos encontrarnos durante l
 
 {{< youtube id=X9JWvrbBWOU loading=lazy >}}
 
+Este documento [*If the person with OCD refuses help* (Si la persona con TOC rechaza la ayuda)](https://ocdaction.org.uk/wp-content/uploads/2019/12/if-the-person-with-ocd-refuses-help.docx_.pdf), esta extraído del libro «*Obsessive Compulsive Disorders. A complete Guide to Getting Well and Statying Well* (TOC. Guía completa para recuperarse y mantenerse bien)» de Fred Penzel. En él nos indica que, aunque los resultados a largo plazo de las personas afectadas por TOC que no reciben tratamiento no ha sido estudiado científicamente, basándose en su experiencia clínica, el impacto en las personas sin tratar depende de la severidad del TOC y distingue tres casos:
+
+* Síntomas leves y estables: el TOC no incapacita totalmente a la persona, pero afecta progresivamente a su calidad de vida.
+* Síntomas moderados o graves estables: la persona se adapata a vivir con una calidad de vida muy reducida.
+* Síntomas progresivos y graves: el problema va empeorando con las evitaciones  y las personas corren el riesgo de quedar aisladas o dependientes de familiares ya que son incapaces de cuidarse a sí mismas.
+
+También explica que la mayoria de los afectados que no quieren tratarse, en realidad lo harían, pero no quieren sufrir el malestar e incomodidad que implica confrontar sus miedos en terapia, por lo que prefieren el malestar conocido. Y nos advierte de que intentar obligar, amenazar, engañar o administrar medicación a escondidas suele fracasar y generar más rechazo hacia la terapia en el futuro.
+
+Cuando nuestros familiares y amigos no desean buscar ayuda, nosotros deberíamos cambiar el enfoque para no perpetuar el problema, por lo que nos recomienda:
+* Romper la codependencia: adaptamos nuestra vida al TOC de nuestro familiar, convirtiendo la relación en dos partes no funcionales.
+* Establecer límites firmes: deberíamos desvincularnos del TOC, dejar de participar en rituales, evitar acomodaciones y enfocarnos en nuestras propias vidas.
+* «Las personas solo cambian cuando resulta demasiado peligroso seguir como están»: al retirar el acomodamiento familiar, el afectado puede llegar a considerar el tratamiento al ver que la situación ya no es sostenible.
+
+Aunque parece una obviedad, Penzel aclara que todas estas recomendaciones no incluyen los casos de «peligro inminente», es decir, cuando las compulsiones o evitaciones ponen en peligro la salud física o hay amenazas o ideaciones suicidas.
+
 
 ### ¿Cómo se valora el TOC?
 
@@ -109,22 +124,6 @@ Los psicólogos y psiquiatras valoran la gravedad del TOC en función de la seve
 Se denomina comorbilidad cuando coexisten simultáneamente dos enfermedades o trastornos en la misma persona. A lo largo de la vida, algunas personas con TOC pueden sufrir otros trastornos[^2], principalmente trastornos de ansiedad (fobia social u otras fobias) y trastornos depresivos. Por ello es importante informar a los profesionales cuando nuestro familiar está más triste, apagado o nervioso de lo habitual.
 
 [^2]: Según los estudios de [Ruscio (2010)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2797569) y [Torres (2016)](https://repositorio.unesp.br/bitstream/11449/161046/1/WOS000366463000073.pdf), en torno al 90% de las personas con TOC sufren algún trastorno de ansiedad a lo largo de su vida. 
-
-
-### Prevalencia
-
-El TOC es mucho más frecuente de lo que pensamos. Según estudios[^estudios-prevalencia] en la población general, entre un 2 y un 4 de cada cien lo sufre en algún momento de su vida, y entre 1 y 3 lo padecen en un año cualquiera. Esto último significa, por ejemplo, que en España con 50 millones de habitantes (2026), hay entre medio millón y un millón y medio de personas afectadas. 
-
-Puede comenzar a manifestarse tan pronto como a los tres y cuatro años de edad, con dos picos: uno alrededor de los 11 años, sobre todo en niñas, y el mayor al finalizar la adolescencia: más de la mitad de los casos en algunos estudios. En ocho de cada diez personas afectadas, antes de los 25 años.
-
-
-#### TOC Infanto-juvenil
-
-En un estudio en la población infantil[^estudio-prevalencia-infantil] (entre 8 y 14 años) en España los datos fueron de 1.5% de afectados por TOC y un 5,5% de afectados por TOC subclínico, es decir, presentaban síntomas obsesivos-compulsivos, pero sin causarles un malestar o interferencia significativa en su vida. 
-
-[^estudios-prevalencia]: 2-4 de cada 100 a lo largo de la vida y 1-3 en un año: 2,3 % y 1,2 % en EE. UU. [Ruscio (2010)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2797569); 4,1 % y 3,0 % en 10 países, con 26.136 adultos [Stein (2025)](https://doi.org/10.1186/s12916-025-04209-5).
-
-[^estudio-prevalencia-infantil]: [Canals (2012)](https://www.elsevier.es/en-revista-international-journal-clinical-health-psychology-355-articulo-socio-demographic-psychopathological-risk-factors-in-X1697260013005032)
 
 
 ## Medicación y otros tratamientos psiquiátricos
