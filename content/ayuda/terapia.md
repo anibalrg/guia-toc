@@ -101,7 +101,7 @@ También explica que la mayoria de los afectados que no quieren tratarse, en rea
 Cuando nuestros familiares y amigos no desean buscar ayuda, nosotros deberíamos cambiar el enfoque para no perpetuar el problema, por lo que nos recomienda:
 * Romper la codependencia: adaptamos nuestra vida al TOC de nuestro familiar, convirtiendo la relación en dos partes no funcionales.
 * Establecer límites firmes: deberíamos desvincularnos del TOC, dejar de participar en rituales, evitar acomodaciones y enfocarnos en nuestras propias vidas.
-* «Las personas solo cambian cuando resulta demasiado peligroso seguir como están»: al retirar el acomodamiento familiar, el afectado puede llegar a considerar el tratamiento al ver que la situación ya no es sostenible.
+* «Las personas solo cambian cuando resulta demasiado peligroso seguir como están». Al retirar el acomodamiento familiar, el afectado puede llegar a considerar el tratamiento al ver que la situación ya no es sostenible.
 
 Aunque parece una obviedad, Penzel aclara que todas estas recomendaciones no incluyen los casos de «peligro inminente», es decir, cuando las compulsiones o evitaciones ponen en peligro la salud física o hay amenazas o ideaciones suicidas.
 
