@@ -177,7 +177,7 @@ type: docs
     
     {{< card
         title="Overcoming OCD (Superando el TOC) [EN]"
-        subtitle="Blog de sobre el TOC de este sitio británico que ofrece tratamiento para el TOC y esta dirigido por el profesor David Veale."
+        subtitle="Blog de este sitio británico que ofrece tratamiento para el TOC y esta dirigido por el profesor David Veale."
         link="https://overcomingocd.co.uk/blog/"
     >}}
 
