@@ -86,7 +86,9 @@ Como podemos observar, en el caso de Mademoiselle F. se dan muchos de los elemen
 * Psicóloga clínica especialista en TOC.
 * Directora y coordinadora del equípo técnico de la Asociación [TOC Granada](https://www.tocgranada.com).
 * Vicepresidenta de la Fundación [TOC Granada](https://www.tocgranada.com).
-* Autora del libro [Detección del TOC en niños]({{% relref "/recursos/#book-detección-del-toc-en-niños" %}}) y coatura de [Qué debo hacer ante los pensamientos obsesivos por mi TOC](https://www.tocgranada.com/producto/que-debo-hacer-ante-los-pensamientos-obsesivos-por-mi-toc/).
+* Autora o coautora de los libros:
+  - [Detección del TOC en niños]({{% relref "/recursos/#book-detección-del-toc-en-niños" %}})
+  - [Qué debo hacer ante los pensamientos obsesivos por mi TOC](https://www.tocgranada.com/producto/que-debo-hacer-ante-los-pensamientos-obsesivos-por-mi-toc/).
 
 
 ### Wayne K. Goodman.
@@ -98,10 +100,17 @@ Durante los años 80, Goodman fue uno de los investigadores principales del prim
 
 ### [Edna Ben Jacob Foa](https://en.wikipedia.org/wiki/Edna_Foa)
 
+Psicóloga clínica reconocida mundialmente como una de las máximas autoridades en el tratamiento del trastorno por estrés postraumático (TEPT), del TOC y de los trastornos de ansiedad. Su labor transformó la práctica clínica y fue fundamental para la difusión de terapias basadas en la evidencia científica. Fue profesora en la Universidad de Pensilvania (Filadelfia, EE.UU.), donde fundó el [Centro para el Tratamiento y Estudio de la Ansiedad](https://www.med.upenn.edu/ctsa/)    .
+
+Edna Foa está considerada una pionera del desarrollo de la terapia de exposición prolongada (PE) para tratar el TEPT y la exposición con prevención de respuesta (ERP) para el TOC. Ambos tratamientos, con el tiempo, se convirtiero en estándares de referencia por su sólida base científica. 
+
 
 ### Steve C. Hayes
 
-Creador de la terapia de aceptación y compromiso, que ha influido en el actual tratamiendo del TOC.
+Psicólogo clínico creador de la terapia de aceptación y compromiso (*Acceptance and Commitment Therapy*, *ACT*), se le considera uno de los psicólogos más influyentes en la psicología contemporánea. Es profesor emérito en la Universidad de Nevada (Reno, EE.UU.).
+
+Aunque la {{< term EPR >}} es el tratamiento de referencia para el TOC, la *ACT* intenta complementarla abordar algunas de sus limitaciones, especialmente el rechazo inicial a las exposiciones de algunas personas.
+
 
 <!-- ### John Hershfield -->
 
@@ -162,12 +171,12 @@ Ha publicado multitud de libros y cientos de artículos sobre el TOC y los trast
 Psicólogo pionero por su trabajo en la terapia cognitivo-conductual, la comprensión del TOC —es uno de los creadores del modelo cognitivo del TOC— y los trastornos de ansiedad. Ha contribuido a perfeccionar el enfoque de la TCC para el tratamiento del TOC. Creador de conceptos como: *ritual mental*, *reaseguración*, *comprobación compulsiva* y otros.
 
 
-### [Jeffrey M. Schwartz](https://en.wikipedia.org/wiki/Jeffrey_M._Schwartz) [EN]
+### [Jeffrey M. Schwartz](https://jeffreymschwartz.com/) [EN]
 
-Uno de los psiquiatras especializado en TOC más conocidos.
+Es un psiquiatra experto en neuroplasticidad cerebral y uno de los pioneros en el estudio del TOC. Para ello, se basó en la idea de que la mente puede modificar la química y el funcionamiento cerebral. Es investigador de la *Universidad de California en Los Ángeles* (*UCLA*).
 * Creador de los conocidos como **Los cuatro pasos**: reetiquetar, reatribuir, reenfocar y reevaluar.
-* Autor del famoso libro [Desbloquea tu cerebro]({{% relref "/recursos/#book-desbloquea-tu-cerebro" %}}).
-
+* Autor de uno de los libros más famosos sobre el TOC: [*Brain Lock: Free Yourself from OCD*, Desbloquea tu cerebro: libérate del comportamiento obsesivo-compulsivo]({{% relref "/recursos/#book-desbloquea-tu-cerebro" %}}).
+* Otros libros de los que es autor: *The Mind and the Brain*, *Neuroplasticity and the Power of Mental Force*, *You Are Not Your Brain*. 
 
 ### Carles Soriano-Mas
 
@@ -177,8 +186,15 @@ Investigador y profesor asociado especializado en neuroimagen, neuropsicoloǵía
 * Investigador asociada del Centro de Investigación Biomédica en Red en Salud Mental (CIBERSAM) del Ministerio de Economía y Competividad.
 
 
-<!-- ### David Veale -->
+### [David Veale](https://www.veale.co.uk/)
 
+Psiquiátra cuya investigación se ha centrado en el TOC, el {{< term TDC >}}, la emotofobia (miedo a vomitar) y la depresión.  
+* Consultor de psiquiatría en {{< term TCC >}} en el *Centre for Anxiety Disorders and Trauma* del Maudsley Hospital y en la Unidad Residencial de Trastornos de la Ansiedad del Bethelen Royal Hospital (Londres), donde dirige un servicio ambulatorio y residencial para personas con TOC y {{< term TDC >}}.
+* Profesor visitante del Instituto de Psiquiatría, Psicología y Neurociencia del King's College (Londres).
+* Coautor del libro *Overcoming Obssesive Compulsive Disorder*.
+* Miembro del grupo que elaboró la guía [NICE](https://www.nice.org.uk/Guidance/CG31) sobre TOC y TDC.
+* Coofundador de [OCD Action UK](http://www.ocdaction.org.uk/).
+* Director de [*Overcoming OCD*, Superando el TOC](https://overcomingocd.co.uk/).
 
 ### [Claire Weekes](https://en.wikipedia.org/wiki/Claire_Weekes) [EN]
 

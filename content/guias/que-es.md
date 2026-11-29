@@ -89,6 +89,20 @@ Las obsesiones de María giran entorno a causar daño a alguien. Le hacen sentir
 
 Pedro está evitando tocar, abrazar o besar a su nieto, por lo que, incoscientemente, está validando el miedo que le produce su obsesión y su cerebro está aprendiendo que este miedo es real y en el futuro dará mayor importancia aún a estos pensamientos.
 
+### Prevalencia
+
+El TOC es mucho más frecuente de lo que pensamos. Según estudios[^estudios-prevalencia] en la población general, entre un 2 y un 4 de cada cien lo sufre en algún momento de su vida, y entre 1 y 3 lo padecen en un año cualquiera. Esto último significa, por ejemplo, que en España con 50 millones de habitantes (2026), hay entre medio millón y un millón y medio de personas afectadas. 
+
+Puede comenzar a manifestarse tan pronto como a los tres y cuatro años de edad, con dos picos: uno alrededor de los 11 años, sobre todo en niñas, y el mayor al finalizar la adolescencia: más de la mitad de los casos en algunos estudios. En ocho de cada diez personas afectadas, antes de los 25 años.
+
+
+#### TOC Infanto-juvenil
+
+En un estudio en la población infantil[^estudio-prevalencia-infantil] (entre 8 y 14 años) en España los datos fueron de 1.5% de afectados por TOC y un 5,5% de afectados por TOC subclínico, es decir, presentaban síntomas obsesivos-compulsivos, pero sin causarles un malestar o interferencia significativa en su vida. 
+
+[^estudios-prevalencia]: 2-4 de cada 100 a lo largo de la vida y 1-3 en un año: 2,3 % y 1,2 % en EE. UU. [Ruscio (2010)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2797569); 4,1 % y 3,0 % en 10 países, con 26.136 adultos [Stein (2025)](https://doi.org/10.1186/s12916-025-04209-5).
+
+[^estudio-prevalencia-infantil]: [Canals (2012)](https://www.elsevier.es/en-revista-international-journal-clinical-health-psychology-355-articulo-socio-demographic-psychopathological-risk-factors-in-X1697260013005032)
 
 ### Causas y factores de riesgo
 

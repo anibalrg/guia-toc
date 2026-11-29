@@ -145,20 +145,30 @@ type: docs
         link="https://www.psychiatry.org/psychiatrists/practice/dsm/"
     >}}
 
-
     {{< card
         title="ICOCS (International College of Obsessive Compulsive Spectrum Disorders, Colegio Internacional de trastornos del Espectro Obsesivo-Compulsivo) [EN]"
         subtitle="ONG dedicada a fomentar la investigación y promover la sensibilización sobre el TOC y los trastornos de su espectro."
         link="https://icocs.org/"
     >}}
 
+    {{< card
+        title="NICE OCD and BDD: treatment (National Institute for Health and Care Excellence) [EN]"
+        subtitle="Guía con las pautas para el tratamiento del TOC y el TDC (trastorno dismórfico corporal) elaborados para el sistema de salud público británico (*NHS*)"
+        link="https://www.nice.org.uk/Guidance/CG31"
+    >}}
 
     {{< card
         title="OCD (TOC) [EN]"
         subtitle="Información sobre el TOC de la *American Psychological Association* (Asociación Estadounidense de Psicología)"
         link="https://www.apa.org/topics/ocd/index"
     >}}
-   
+
+    {{< card
+        title="OCD Action (Acción TOC) [EN]"
+        subtitle="ONG británica que trabaja para que: el TOC se comprenda mejor, se diagnostique rápidamente, se trate adecuamente, y nadie se sienta avergonzado de pedir ayuda."
+        link="https://ocdaction.org.uk/"
+    >}}
+
     {{< card
         title="OCD-UK (TOC-Reino Unido) [EN]"
         subtitle="ONG británica que asesora y presta apoyo a las personas afectadas por el TOC y realiza campañas de sensibilización para acabar con la trivialización y el estigma."
@@ -166,12 +176,11 @@ type: docs
     >}}
     
     {{< card
-        title="OCD Action (Acción TOC) [EN]"
-        subtitle="ONG británica que trabaja para que: el TOC se comprenda mejor, se diagnostique rápidamente, se trate adecuamente, y nadie se sienta avergonzado de pedir ayuda."
-        link="https://ocdaction.org.uk/"
+        title="Overcoming OCD (Superando el TOC) [EN]"
+        subtitle="Blog de este sitio británico que ofrece tratamiento para el TOC y esta dirigido por el profesor David Veale."
+        link="https://overcomingocd.co.uk/blog/"
     >}}
-    
-    
+
 
 {{< /cards >}}
 
