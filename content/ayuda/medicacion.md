@@ -4,11 +4,7 @@ title: Medicación
 weight: 4
 ---
 
-## Medicación
-
 ### ¿Cómo se valora el TOC?
-
-#### Gravedad del TOC
 
 Los psicólogos y psiquiatras valoran la gravedad del TOC en función de la severidad de los síntomas antes de comenzar el tratamiento. Para ello se tienen en cuenta: la cantidad de obsesiones, la intensidad del malestar, el nivel de ansiedad, las horas diarias que la persona dedica a las compulsiones, etc. Se utilizan herramientas en forma de cuestionario, como la conocida por la escala Y-BOCS[^escalas] (*Yale-Brown Obssesive-Compulsive Scale*) y su versión para menores: CY-BOCS (*Children Y-BOCS*). Ambas evalúan las compulsiones y las obsesiones y las puntúan, valorando la severidad del TOC como: muy leve, leve, moderado o severo.
 
@@ -41,7 +37,7 @@ En estas dos charlas la eminente [Dra. Pino Alonso](/personas/#dra-mar%c3%ada-de
 
 ### Retirada progresiva de la medicación
 
-Una vez que la persona afectada ha completado la terapia, comienza a disminuir la dosis de psicofármacos que toma. En el siguiente vídeo Mark Horowitz explica de la forma ideal de retirarlos para evitar problemas como posibles recaídas.
+En el caso de que la persona afectada tiene pautado psicofármacos para complementar la terapia, una vez que se determina que clínicamente no tiene TOC, se suele comenzar a disminuir de manera progresiva la dosis de psicofármacos. En el siguiente vídeo el psiquiatra Mark Horowitz explica de la forma ideal de retirarlos para evitar problemas como posibles recaídas.
 
 {{< youtube id=OIy14ZnqIJY loading=lazy >}}
 

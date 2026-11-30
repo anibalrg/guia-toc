@@ -4,8 +4,6 @@ title: Terapia
 weight: 3
 ---
 
-## Terapia
-
 El tratamiento estándar para el TOC se basa en la **Terapia Cognitivo-Conductual** (**TCC**) con la técnica de **Exposición** y **Prevención de Respuesta** (**EPR**). Esta terapia debe ser aplicada por psicólogos, idealmente, especialistas en TOC. En algunos casos será necesaria la ayuda de medicamentos antidepresivos, que deben ser recetados y pautados por psiquiatras.
 
 {{< callout type="info">}}
@@ -34,13 +32,15 @@ Para hacerlo más llevadero, este trabajo se realiza de forma **jerárquica** y 
 
 #### ¿Por qué funciona la EPR?
 
-La **habituación** y la **neuroplasticidad** son los dos mecanismos que explican la eficacia de esta técnica. La habituación permite tolerar el malestar inmediato y reducir la señal de alarma del cerebro, mientras que la neuroplasticidad refuerza el cambio a largo plazo hasta modificar las redes neuronales que activan las obsesiones y las compulsiones.
+La **habituación** y la **neuroplasticidad**[^habituación-neuronal] son los dos mecanismos que explican la eficacia de esta técnica. La habituación permite tolerar el malestar inmediato y reducir la señal de alarma del cerebro, mientras que la neuroplasticidad refuerza el cambio a largo plazo hasta modificar las redes neuronales que activan las obsesiones y las compulsiones.
 
 La habituación es la forma más básica de aprendizaje del sistema nervioso y se define como la disminución progresiva de la respuesta conductual y neuronal ante la presentación repetida de un mismo estímulo. Al exponerse repetidamente al estímulo temido y no realizar el ritual, la ansiedad baja. El sistema nervioso produce un filtrado neuronal que disminuye la intensidad del malestar y reduce la duración de la respuesta de alarma. Con el  tiempo, el cerebro etiqueta el estímulo como menos importante.
 
 La neuroplasticidad es la capacidad del cerebro para modificar la fuerza de las conexiones sinápticas y reorganizar sus circuitos neuronales en función de la experiencia. Los rituales refuerzan las vias cerebrales del trastorno. Durante la EPR, al sustituir la compulsión por otra conducta o un reenfoque de la atención, se interrumpe la respuesta automática. A largo plazo, el entrenamiento continuado debilita los ciruitos neuronales del TOC y establece redes neuronales alternativas. 
 
 Durante las exposiciones, uno de los mayores desafíos es la ansiedad que genera no poder realizar rituales ni evitaciones. Para ayudar a tolerarlo sin ceder a la compulsión se han desarrollado modelos o técnicas que abordan esto. Dos de los más conocidos son los descritos por [Claire Weekes](/personas/#claire-weekes) y [Jeffrey Schwartz](/personas/#jeffrey-schwartz) respectivamente.
+
+[^habituación-neuronal]: [Habituación Neuronal: Aprender a Ignorar](https://ineurociencias.org/habituation-neuroscience/#habituacion_y_neuroplasticidad_memoria_y_circuitos_neuronales). Jesús Porta Etessman, 2017. [Instituto de Neurociencias aplicadas](https://ineurociencias.org/).
 
 ####  Los cuatro pasos de Claire  Weekes
 [Claire Weekes](/personas/#claire-weekes) fue una de las pioneras en el estudio de la ansieda —ella  misma los sufría. Describió su método en su libro *Hope and Help for Your Nerves* (Esperanza y ayuda para tus nervios) y constaba de cuatro pasos:
