@@ -1,33 +1,46 @@
 ---
 date: 2026-04-30T16:36:37+02:00
-title: Tratamiento
+title: Terapia
 weight: 3
 ---
 
-## Terapia
-
-El tratamiento estándar para el TOC se basa en la Terapia Cognitivo-Conductual (TCC) con la técnica de Exposición y Prevención de Respuesta (ERP). Esta terapia debe ser aplicada por psicólogos, idealmente especialistas en TOC. En algunos casos será necesaria la ayuda de medicación que debe ser recetada y pautada por psiquiatras.
+El tratamiento estándar para el TOC se basa en la **Terapia Cognitivo-Conductual** (**TCC**) con la técnica de **Exposición** y **Prevención de Respuesta** (**EPR**). Esta terapia debe ser aplicada por psicólogos, idealmente, especialistas en TOC. En algunos casos será necesaria la ayuda de medicamentos antidepresivos, que deben ser recetados y pautados por psiquiatras.
 
 {{< callout type="info">}}
 Iniciar el tratamiento lo antes posible es el aspecto más importate para tener las máximas posibilidades de éxito.
 {{< /callout >}}
 
-El principal inconveniente del tratamiento es que los afectados de TOC **son los que más tardan** en pedir ayuda de todas las patologías mentales. **Los adultos tardan entre siete y diez años**[^retraso-terapia], mientras que **los menores entre dos y tres**. Sin tratamiento, el TOC puede cronificarse y aparecer de forma episódica a lo largo de la vida.
+El principal inconveniente del tratamiento es que **los afectados de TOC son los que más tardan en pedir ayuda** de todas las patologías mentales. Los adultos tardan entre siete y diez años[^retraso-terapia], mientras que los menores entre dos y tres. Sin tratamiento, el TOC puede cronificarse y aparecer de forma episódica a lo largo de la vida.
 
-En España, en el caso de la sanidad pública, se debe acudir primero a la atención primaria, o al pediatra en caso de menores, para que deriven vuestro caso a los psicólogos y psiquiatras correspondientes.
+En España, en el caso de la sanidad pública, se debe acudir primero a la atención primaria, o al pediatra en caso de menores, para que deriven nuestro caso a los psicólogos y psiquiatras correspondientes.
 
 [^retraso-terapia]: [*Mental Health Stats*, OCD in adults (USA)](https://mhstats.org/adults/ocd/), [Pampoloni (2021)](https://www.sciencedirect.com/science/article/pii/S0010440X22000487#bb0860
 )
 
 ### ¿En qué consiste la terapia?
 
-La **terapia cognitivo-conductual (TCC)** se basa en la idea de que pensamientos, emociones y comportamientos están interconectados. Su objetivo principal no es erradicar los pensamientos intrusivos —los cuales son inevitables—, sino cambiar el significado negativo que se les atribuye y modificar la manera en que se reacciona ante ellos.
+#### TCC (Terapia cognitivo-conductual)
+La TCC se basa en la idea de que pensamientos, emociones y comportamientos están interconectados. Su objetivo principal no es erradicar los pensamientos intrusivos —los cuales son inevitables—, sino cambiar el significado negativo que se les atribuye y modificar la manera en que se reacciona ante ellos.
 
-Dentro de la TCC, la **exposición y prevención de respuesta (EPR)** es una técnica conductual estructurada en dos partes: **exposición** y **prevención de respuesta**. La exposición consiste en enfrentarse a las situaciones, objetos o pensamientos que desencadenan ansiedad o temor. Mientras que la prevención de respuesta consiste en evitar conscientemente las compulsiones para neutralizar la ansiedad o evitar el peligro percibido.
+#### EPR (Exposición y prevención de respuesta)
+Dentro de la TCC, la EPR es una técnica conductual estructurada en dos partes: **exposición** y **prevención de respuesta**. La exposición consiste en enfrentarse a las situaciones, objetos o pensamientos que desencadenan el malestar o el miedo y producen ansiedad. La prevención de respuesta trata de no realizar conscientemente las compulsiones para neutralizar la ansiedad o evitar el peligro percibido.
 
-En lugar de solo soportar el malestar, el paciente pone a prueba la veracidad de sus miedos obsesivos y comprueba que las consecuencias temidas no se cumplen y que la ansiedad disminuye por sí sola mediante la repetición (**habituación**). Para hacerlo manejable, este trabajo se realiza de forma **jerárquica** y **progresiva**, comenzando por situaciones que generan una ansiedad tolerable y avanzando gradualmente hacia los retos más difíciles, es decir, aquellos que generan más ansiedad.
+Se trata de que la persona afectada ponga a prueba sus miedos obsesivos al comprobar que las consecuencias que temía no se cumplen y que la ansiedad disminuye por sí sola.
 
-Durante el tratamiento, uno de los mayores desafíos es la ansiedad que genera no poder realizar rituales no evitaciones. Para ayudar a tolerarlo sin ceder a la compulsión se han desarrollado modelos o técnicas que abordan esto. Dos de los más conocidos son los descritos por [Claire Weekes](/personas/#claire-weekes) y [Jeffrey Schwartz](/personas/#jeffrey-schwartz) respectivamente.
+Para hacerlo más llevadero, este trabajo se realiza de forma **jerárquica** y **progresiva**. Se comienza por situaciones que generan una ansiedad tolerable y se avanzan gradualmente hacia los retos que generan más ansiedad.
+
+
+#### ¿Por qué funciona la EPR?
+
+La **habituación** y la **neuroplasticidad**[^habituación-neuronal] son los dos mecanismos que explican la eficacia de esta técnica. La habituación permite tolerar el malestar inmediato y reducir la señal de alarma del cerebro, mientras que la neuroplasticidad refuerza el cambio a largo plazo hasta modificar las redes neuronales que activan las obsesiones y las compulsiones.
+
+La habituación es la forma más básica de aprendizaje del sistema nervioso y se define como la disminución progresiva de la respuesta conductual y neuronal ante la presentación repetida de un mismo estímulo. Al exponerse repetidamente al estímulo temido y no realizar el ritual, la ansiedad baja. El sistema nervioso produce un filtrado neuronal que disminuye la intensidad del malestar y reduce la duración de la respuesta de alarma. Con el  tiempo, el cerebro etiqueta el estímulo como menos importante.
+
+La neuroplasticidad es la capacidad del cerebro para modificar la fuerza de las conexiones sinápticas y reorganizar sus circuitos neuronales en función de la experiencia. Los rituales refuerzan las vias cerebrales del trastorno. Durante la EPR, al sustituir la compulsión por otra conducta o un reenfoque de la atención, se interrumpe la respuesta automática. A largo plazo, el entrenamiento continuado debilita los ciruitos neuronales del TOC y establece redes neuronales alternativas. 
+
+Durante las exposiciones, uno de los mayores desafíos es la ansiedad que genera no poder realizar rituales ni evitaciones. Para ayudar a tolerarlo sin ceder a la compulsión se han desarrollado modelos o técnicas que abordan esto. Dos de los más conocidos son los descritos por [Claire Weekes](/personas/#claire-weekes) y [Jeffrey Schwartz](/personas/#jeffrey-schwartz) respectivamente.
+
+[^habituación-neuronal]: [Habituación Neuronal: Aprender a Ignorar](https://ineurociencias.org/habituation-neuroscience/#habituacion_y_neuroplasticidad_memoria_y_circuitos_neuronales). Jesús Porta Etessman, 2017. [Instituto de Neurociencias aplicadas](https://ineurociencias.org/).
 
 ####  Los cuatro pasos de Claire  Weekes
 [Claire Weekes](/personas/#claire-weekes) fue una de las pioneras en el estudio de la ansieda —ella  misma los sufría. Describió su método en su libro *Hope and Help for Your Nerves* (Esperanza y ayuda para tus nervios) y constaba de cuatro pasos:
@@ -104,48 +117,5 @@ Cuando nuestros familiares y amigos no desean buscar ayuda, nosotros deberíamos
 * «Las personas solo cambian cuando resulta demasiado peligroso seguir como están». Al retirar el acomodamiento familiar, el afectado puede llegar a considerar el tratamiento al ver que la situación ya no es sostenible.
 
 Aunque parece una obviedad, Penzel aclara que todas estas recomendaciones no incluyen los casos de «peligro inminente», es decir, cuando las compulsiones o evitaciones ponen en peligro la salud física o hay amenazas o ideaciones suicidas.
-
-
-### ¿Cómo se valora el TOC?
-
-#### Gravedad del TOC
-
-Los psicólogos y psiquiatras valoran la gravedad del TOC en función de la severidad de los síntomas antes de comenzar el tratamiento. Para ello se tienen en cuenta: la cantidad de obsesiones, la intensidad del malestar, el nivel de ansiedad, las horas diarias que la persona dedica a las compulsiones, etc. Se utilizan herramientas en forma de cuestionario, como la conocida por la escala Y-BOCS[^escalas] (*Yale-Brown Obssesive-Compulsive Scale*) y su versión para menores: CY-BOCS (*Children Y-BOCS*). Ambas evalúan las compulsiones y las obsesiones y las puntúan, valorando la severidad del TOC como: muy leve, leve, moderado o severo.
-
-[^escalas]: La escala *Y-BOCS* evalúa 10 aspectos del TOC, 5 de obsesiones y 5 de compulsiones puntuándolos de 0 a 4. Los criterios se basan en:
-    * el **tiempo** que ocupan las obsesiones y las compulsiones;
-    * el **impacto en la vida** de la persona: laboral o escolar, relaciones familiares, relaciones sociales; 
-    * el **malestar** que provocan las obsesiones;
-    * la capacidad de **resistencia** contra las obsesiones: se esfuerza por detenerlas, ignorarlas, caer en ellas...;
-    * la capacidad de **control** para sobrellevar los síntomas.
-
-#### Comorbilidad
-
-Se denomina comorbilidad cuando coexisten simultáneamente dos enfermedades o trastornos en la misma persona. A lo largo de la vida, algunas personas con TOC pueden sufrir otros trastornos[^2], principalmente trastornos de ansiedad (fobia social u otras fobias) y trastornos depresivos. Por ello es importante informar a los profesionales cuando nuestro familiar está más triste, apagado o nervioso de lo habitual.
-
-[^2]: Según los estudios de [Ruscio (2010)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2797569) y [Torres (2016)](https://repositorio.unesp.br/bitstream/11449/161046/1/WOS000366463000073.pdf), en torno al 90% de las personas con TOC sufren algún trastorno de ansiedad a lo largo de su vida. 
-
-
-## Medicación y otros tratamientos psiquiátricos
-
-En estas dos charlas la eminente [Dra. Pino Alonso](/personas/#dra-mar%c3%ada-del-pino-alonso) explica todos los posibles tratamientos del TOC desde del punto de vista psiquiátrico: desde los farmacos (cómo funcionan, cuánto tiempo hay que tomarlos, efectos secundarios) hasta la estimulación magnética transcraneal y la estimulación cerebral profunda para los casos muy graves y resistentes.
-  
-* **Tratamientos farmacológicos del TOC.** 
-
-  {{< youtube id=PwRkQ_WxZtQ >}}
-  
-* **Tratamientos para pacientes con TOC resistente o muy grave**.
-
-{{< youtube id=Ra9Pv5vl7LA loading=lazy >}}
-  
-
-### Retirada progresiva de la medicación
-
-Una vez que la persona afectada ha completado la terapia, comienza a disminuir la dosis de psicofármacos que toma. En el siguiente vídeo Mark Horowitz explica de la forma ideal de retirarlos para evitar problemas como posibles recaídas.
-
-{{< youtube id=OIy14ZnqIJY loading=lazy >}}
-
-
-
 
 
