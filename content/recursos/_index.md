@@ -1,7 +1,7 @@
 ---
 date: 2026-04-30T16:37:55+02:00
 title: Recursos
-weight: 2
+weight: 3
 toc: false
 type: docs
 ---
@@ -133,6 +133,7 @@ type: docs
         subtitle="Información sobre salud mental en general del *NIH* (*National Institutes of Health*, Institutos Nacionales de Salud de los EE.UU.)"
         link="https://medlineplus.gov/spanish/mentalhealth.html"
     >}}
+        
     
 {{< /cards >}}
 

@@ -1,7 +1,7 @@
 ---
 date: 2026-11-23
 title: Legal
-weight:
+weight: 10
 toc: true
 hideFooterLegal: true
 
