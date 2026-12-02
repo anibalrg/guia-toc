@@ -1,7 +1,7 @@
 ---
 date: 2026-05-12
 title: Nombres
-weight:
+weight: 6
 toc: true
 ---
 
