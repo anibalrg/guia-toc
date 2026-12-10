@@ -4,8 +4,7 @@ title: Tratamiento
 weight: 2
 ---
 
-El tratamiento estándar para el TOC se basa en la **terapia cognitivo-conductual** (**TCC**) con la técnica de **exposición** y **prevención de respuesta** (**EPR**). Esta terapia debe ser aplicada por psicólogos especializados en TOC. En algunos casos es necesaria la ayuda de medicamentos antidepresivos, que deben ser recetados y pautados 
-por psiquiatras.
+El tratamiento estándar para el TOC consiste en la **terapia cognitivo-conductual** (**TCC**) con la técnica de **exposición** y **prevención de respuesta** (**EPR**). Esta terapia debe ser aplicada por psicólogos especializados en TOC. En algunos casos es necesaria la ayuda de medicamentos antidepresivos, que deben ser recetados y pautados por psiquiatras.
 
 {{< callout type="info">}}
 Ser diagnosticado e iniciar el tratamiento lo antes posible es el aspecto más importate para tener las máximas posibilidades de éxito.
