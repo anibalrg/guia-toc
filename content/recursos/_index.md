@@ -186,41 +186,14 @@ type: docs
 {{< /cards >}}
 
 
-### Foros
-
-{{< callout type="warning" >}}
-Si vas a participar, por favor, ten en cuenta que algunas personas afectadas por TOC acuden a estos foros buscando confirmación (*reassurance*), una de las forma de compulsión.
-{{< /callout >}}
-
-{{< cards cols="2" >}}
-    {{< card
-        title="Foro TOC"
-        subtitle="Foro para afectados de TOC de Leonardo Vitali"
-        link="https://www.forotoc.com/foros"
-    >}}
-    {{< card
-        title="My OCD Community"
-        subtitle="Foro oficial de la IOCDF (*International OCD Foundation*) [EN]"
-        link="https://iocdf.org"
-    >}}
-    {{< card
-        title="reddit/OCD"
-        subtitle="El mayor foro sobre TOC [EN/ES]"
-        link="https://www.reddit.com/r/OCD/"
-    >}}
-
-
-{{< /cards>}}
-
-
 ### Enlaces de interés
 
 {{< cards cols="2" >}}
 
 
     {{< card
-        title="A Short History of OCD, 2009"
-        subtitle="Una breve historia del TOC desde la antigüedad hasta la actualidad. [EN]"
+        title="A Short History of OCD, 2009 [EN]"
+        subtitle="Una breve historia del TOC desde la antigüedad hasta la actualidad."
         link="https://www.ocdhistory.net/index.html"
     >}}
 
@@ -237,14 +210,14 @@ Si vas a participar, por favor, ten en cuenta que algunas personas afectadas por
     >}}
 
     {{< card
-        title="Taming Olivia (Domando a Olivia)"
-        subtitle="Olivia es el nombre del TOC de uno de los autores de este sitio dedicado a ayudar a las personas con TOC y a los que convivimos con ellos. [EN]"
+        title="Taming Olivia (Domando a Olivia) [EN]"
+        subtitle="Olivia es el nombre del TOC de uno de los autores de este sitio dedicado a ayudar a las personas con TOC y a los que convivimos con ellos."
         link="https://www.tamingolivia.com/"
     >}}
 
     {{< card
-        title="The Secret Illness"
-        subtitle="Explorando las realidades del TOC a traves de las artes creativas[EN]"
+        title="The Secret Illness [EN]"
+        subtitle="Exploraban la realidad del TOC a través de las artes."
         link="https://thesecretillness.com/"
     >}}
 
@@ -253,3 +226,38 @@ Si vas a participar, por favor, ten en cuenta que algunas personas afectadas por
 
 
     
+### Foros
+
+{{< callout type="warning" >}}
+Si vas a participar, por favor, ten en cuenta que algunas personas afectadas por TOC acuden a estos foros buscando confirmación (*reassurance*), una de las forma de compulsión.
+{{< /callout >}}
+
+{{< cards cols="2" >}}
+
+    {{< card
+        title="Foro TOC"
+        subtitle="Foro para afectados de TOC de Leonardo Vitali"
+        link="https://www.forotoc.com/foros"
+    >}}
+    
+    {{< card
+        title="My OCD Community [EN]"
+        subtitle="Foro oficial de la *IOCDF* (*International OCD Foundation*)"
+        link="https://iocdf.org"
+    >}}
+
+    {{< card
+        title="OCD-UK Forums [EN]"
+        subtitle="Foros de ayuda de la asociación *OCD UK*."
+        link="https://www.ocdforums.org/"
+    >}}
+
+    {{< card
+        title="reddit/OCD [EN|ES]"
+        subtitle="El mayor foro sobre TOC"
+        link="https://www.reddit.com/r/OCD/"
+    >}}
+    
+{{< /cards>}}
+
+
