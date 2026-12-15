@@ -128,10 +128,37 @@ image="https://le-cdn.website-editor.net/s/14663817c72749f4a3280f38aebae76e/dms3
     
 {{< /cards >}}
 
+
 ### América
-* [Asoc. Latinoamericana del TOC](https://altoc.org).
-* [Fundación Internacional TOC (International OCD Foundation)](https://iocdf.org/es/inicio/) (Boston, Massachusetts, EE.UU.). [EN/ES]
-* [Made of Millions](https://www.madeofmillions.com/es) (Nueva York, EE.UU.; Toronto, Canadá). [EN/ES]
+
+{{< cards cols="2">}}
+    
+        {{< card
+            title="Asociación Lationamericana del TOC"
+            subtitle=""
+            link="https://altoc.org"
+        >}}
+
+        {{< card
+            title="Fundación Hablemos de TOC"
+            subtitle="Fundación con sede en Chile."
+            link="https://hablemosdetoc.cl"
+        >}}
+    
+        {{< card
+            title="International OCD Foundation (IOCDF)"
+            subtitle="Fundación Internacional de TOC con sede en Boston, Massachusetts, EE.UU."
+            link="https://iocde.org/es/inicio"
+        >}}
+    
+        {{< card
+            title="Made of Millions"
+            subtitle="Fundación con sedes en Nueva York (EE.UU) y Toronto (Canadá)."
+            link="https://www.madeofmillions.com/es"
+        >}}
+    
+{{< /cards >}}
+
 
 
 ## Federaciones de salud mental
