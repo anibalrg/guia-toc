@@ -26,7 +26,7 @@ image="https://le-cdn.website-editor.net/s/14663817c72749f4a3280f38aebae76e/dms3
 
         >}}
 
-        {{< card
+    {{< card
         title="Fundación Nacional para el TOC/Planeta TOC"
         alt="Fundación Nacional para el TOC/Planeta TOC"
         subtitle="Arroyomolinos (Madrid)"
@@ -35,7 +35,15 @@ image="https://le-cdn.website-editor.net/s/14663817c72749f4a3280f38aebae76e/dms3
     >}}
  
     {{< /cards >}}
-    
+
+    {{< card
+        title="Asociación Món Tocat Baix Penedès"
+        alt="Asociación Món Tocat Baix Penedès"
+        subtitle="El Vendrell, Tarragona"
+        link="https://elteumondiferent.com/toc/mon-tocat/" 
+        image=""
+    >}}
+
     
     {{< card
         title="Asociación TOC 2.0"
@@ -168,7 +176,22 @@ Si en tu zona no hay ninguna asociación o fundación especializada en TOC, la [
 ## Grupos de apoyo mutuo/ayuda mutua (GAM) y programa de pacientes expertos
 Casi todas las asociaciones especializadas en TOC gestionan GAM para afectados y familiares, tanto presenciales como por videoconferencia.
 
-* [Asistente personal en salud mental especializado en TOC](https://asistentetoc.com/) Coofundador TOC Zaragoza.
+{{< cards cols="2">}}
+    
+        {{< card
+            title="Asistente personal en salud mental especializado en TOC"
+            subtitle="Yann Lana, uno de los cofundadores de TOC Zaragoza."
+            link="https://asistentetoc.com/"
+        >}}
+
+        {{< card
+            title="Acompaña TOC Albacete"
+            subtitle="Grupo de ayuda mutua TOC Albacete-"
+            link="https://www.instagram.com/acompatoc_albacete/"
+        >}}
+        
+{{< /cards >}}
+
 * [Talk TOC MX](https://talktocmx.wixsite.com/talktocmx) (México). Comunidad de apoyo en información para pacientes con Trastorno Obsesivo Compulsivo.
 
 
