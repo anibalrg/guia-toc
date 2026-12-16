@@ -240,7 +240,7 @@ type: docs
 
     {{< card
         title="Taming Olivia (Domando a Olivia)"
-        subtitle="Olivia es el nombre del TOC de uno de los autores de este sitio dedicado a ayudar a las personas con TOC y a los que convivimos con ellos."
+        subtitle="Olivia es el nombre del TOC de una de las autoras de este asombroso sitio dedicado a ayudar a las personas con TOC y a los que convivimos con ellos."
         link="https://www.tamingolivia.com/"
         icon="location-marker"
         tag="Inglés"
