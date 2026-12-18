@@ -112,8 +112,10 @@ Los síntomas del TOC se van desarrollan gradualmente, pero a veces, puede haber
 * sucesos estresantes;
 * experiencias traumáticas;
 * cambios importantes en la vida (positivos o negativos);
-* cambios hormonales bruscos (por ejemplo, en niñas la menarquia y en mujeres el embarazo o el postparto);
+* cambios hormonales bruscos (por ejemplo, en niñas la menarquia y en mujeres el embarazo o el postparto[^detonante-postparto]);
 * consumo de drogas.
+
+[^detonante-postparto]: [«El TOC me arrebató la experiencia más hermosa de la vida» (SOM 360)](https://www.som360.org/es/monografico/vivir-toc-mas-alla-manias/testimonio/toc-me-arrebato-experiencia-mas-hermosa-vida)
 
 Algunos investigadores creen que, en casos poco frecuentes, ciertas infecciones por estreptococos en menores pueden desencadenar TOC. Se cree que es debido a que el sistema inmnune ataca accidentalmente determinadas zonas del cerebro. Se conoce como PANDAS, (*Pediatric Autoimmune Neuropsychiatric Disorders Associated with Streptococcal infections*).
 
