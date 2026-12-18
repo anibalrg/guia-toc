@@ -148,6 +148,12 @@ image="https://le-cdn.website-editor.net/s/14663817c72749f4a3280f38aebae76e/dms3
         >}}
 
         {{< card
+            title="Club TOC Sin Miedos"
+            subtitle="Comunidad de apoyo mutuo para personas con TOC y trastornos de ansiedad, así como para sus familias."
+            link="https://proximal-eagle-d67.notion.site/Centro-de-Recursos-Club-TOC-Sin-Miedos-2539db3f9c73808cbff4cd47ede0eb52"
+        >}}
+
+        {{< card
             title="Fundación Hablemos de TOC"
             subtitle="Fundación con sede en Chile."
             link="https://hablemosdetoc.cl"
