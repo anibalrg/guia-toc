@@ -170,7 +170,14 @@ image="https://le-cdn.website-editor.net/s/14663817c72749f4a3280f38aebae76e/dms3
             subtitle="Fundación con sedes en Nueva York (EE.UU) y Toronto (Canadá)."
             link="https://www.madeofmillions.com/es"
         >}}
-    
+
+        {{< card
+            title="TOC México"
+            subtitle="Este centro psicológico especializado en el tratamiento del TOC ofrece grupos de apoyo para familiares."
+            link="https://www.tocmexico.com.mx/familias-toc"
+        >}}
+
+
 {{< /cards >}}
 
 
