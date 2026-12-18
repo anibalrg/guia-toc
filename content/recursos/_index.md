@@ -146,6 +146,17 @@ type: docs
 {{< cards cols="2" >}}
 
     {{< card
+        title="Beyond OCD (Más Allá del TOC)"
+        subtitle="Organización dedicada a sensibilizar sobre el TOC, promover la formación y apoyar a las personas afectadas y a sus familias."
+        link="https://beyondocd.org/"
+        icon="star"
+        tag="Inglés"
+        tagColor="blue"
+        tagBorder=false
+    >}}
+
+
+    {{< card
         title="DSM-5 (Diagnostic and Statistic Manual of mental disorders, 5th Edition)"
         subtitle="5ª versión del Manual de diagnóstico y estadística de enfermadades mentales de la *APA* (*American Psychiatric Association*, Asociación Estadounidense de Psiquiatría)."
         link="https://www.psychiatry.org/psychiatrists/practice/dsm/"
@@ -184,6 +195,17 @@ type: docs
         tagColor="blue"
         tagBorder=false
     >}}
+
+    {{< card
+        title="OCD Chicago"
+        subtitle="ONG estadounidense dedicada a proporcionar información sobre el TOC para ayudar a las personas que los sufre y a sus familiares. Realizan guías que traducen al español (actualmente no están disponibles a través de su sitio web)."
+        link="https://ocdchicago.org/"
+        icon="star"
+        tag="Inglés"
+        tagColor="blue"
+        tagBorder=false
+    >}}
+
 
     {{< card
         title="OCD-UK (TOC-Reino Unido)"
