@@ -196,16 +196,6 @@ type: docs
         tagBorder=false
     >}}
 
-    {{< card
-        title="OCD Chicago"
-        subtitle="ONG estadounidense dedicada a proporcionar información sobre el TOC para ayudar a las personas que los sufre y a sus familiares. Realizan guías que traducen al español (actualmente no están disponibles a través de su sitio web)."
-        link="https://ocdchicago.org/"
-        icon="star"
-        tag="Inglés"
-        tagColor="blue"
-        tagBorder=false
-    >}}
-
 
     {{< card
         title="OCD-UK (TOC-Reino Unido)"
