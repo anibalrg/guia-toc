@@ -38,4 +38,14 @@ type: docs
         tagBorder=false
     >}}
 
+
+    {{< card 
+        title="Trastorno Obsesivo-Compulsivo: Cuando los pensamientos no deseados o comportamientos repetitivos toman control. (2024)"
+        subtitle="Guía del *NIMH* (*National Institute of Mental Health* Instituto de Salud Mental de los EE.UU.)."
+        link="https://www.nimh.nih.gov/health/publications/espanol/trastorno-obsesivo-compulsivo"
+        icon="document-text"
+    >}}
+
+
+
 {{< /cards >}}
