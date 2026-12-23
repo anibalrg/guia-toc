@@ -17,12 +17,13 @@ cascade:
 {{< hextra/hero-section heading="h3">}}Objetivo{{< /hextra/hero-section >}}
 {{< hextra/hero-subtitle >}}
 El TOC genera un enorme sufrimiento en las personas que lo padecen y mucha impotencia en quienes intentamos ayudarlas. Comprender cómo funciona este trastorno es esencial para poder acompañarlas sin empeorar el problema.
+
 {{< /hextra/hero-subtitle >}}
 
 
 {{< hextra/hero-section heading="h3">}}Diagnóstico{{< /hextra/hero-section >}}
 {{< hextra/hero-subtitle >}}
-**Lo más urgente es que un psicólogo confirme o descarte que se trata de TOC**, determine si existen o no otros trastornos simultáneamente (comorbilidad) y valore la severidad. Si lo considera necesario, un psiquiatra determinará si es necesaria la administración de algún medicamento como complemento a la terapia.
+**Lo más urgente es que un psicólogo confirme o descarte que se trata de TOC**, determine si existen o no otros trastornos simultáneamente (comorbilidad) y valore la severidad. Si es necesario, un psiquiatra determinará la administración de algún medicamento como complemento a la terapia.
 {{< /hextra/hero-subtitle >}}
 
 
