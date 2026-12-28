@@ -54,11 +54,20 @@ Documental del canal Odisea sobre el TOC. Cosmo, un afectado de TOC desde niño,
 
 ### Reportajes 24: TOC, presos por la obsesión y la duda
 
-**Reportajes 24: TOC, presos por la obsesión y la duda** [24 Horas -TVN Chile](https://www.youtube.com/@24Horas_TVNChile)
+**Reportajes 24: TOC, presos por la obsesión y la duda** [24 Horas - TVN Chile](https://www.youtube.com/@24Horas_TVNChile)
 
-Program de una cadena de televisión chilena sobre personas que sufren de TOC. 
+Programa de la cadena de televisión chilena TVN Chile sobre personas que sufren de TOC.
 
 {{< youtube id=PWPb7KXEjXs loading=lazy >}}
+
+
+### VIVIR CON TOC: La lucha diaria contra los prejuicios y las bromas
+
+**VIVIR CON TOC: La lucha diaria contra los prejuicios y las bromas** [CHV Noticias](https://www.youtube.com/@CHVNoticiasTV)
+
+Reportaje de la cadena de televisión chilena CHV sobre el TOC. En el podemos escuchar, entre otros, al psicólogo Tomás Miño, fundador de la [Fundación Hablemos de TOC](https://www.hablemosdetoc.cl/). 
+
+{{< youtube id=PDe6-a74_qE loading=lazy >}}
 
 
 

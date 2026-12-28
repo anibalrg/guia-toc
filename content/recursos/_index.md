@@ -146,6 +146,17 @@ type: docs
 {{< cards cols="2" >}}
 
     {{< card
+        title="Beyond OCD (Más Allá del TOC)"
+        subtitle="Organización dedicada a sensibilizar sobre el TOC, promover la formación y apoyar a las personas afectadas y a sus familias."
+        link="https://beyondocd.org/"
+        icon="star"
+        tag="Inglés"
+        tagColor="blue"
+        tagBorder=false
+    >}}
+
+
+    {{< card
         title="DSM-5 (Diagnostic and Statistic Manual of mental disorders, 5th Edition)"
         subtitle="5ª versión del Manual de diagnóstico y estadística de enfermadades mentales de la *APA* (*American Psychiatric Association*, Asociación Estadounidense de Psiquiatría)."
         link="https://www.psychiatry.org/psychiatrists/practice/dsm/"
@@ -184,6 +195,7 @@ type: docs
         tagColor="blue"
         tagBorder=false
     >}}
+
 
     {{< card
         title="OCD-UK (TOC-Reino Unido)"
@@ -240,7 +252,7 @@ type: docs
 
     {{< card
         title="Taming Olivia (Domando a Olivia)"
-        subtitle="Olivia es el nombre del TOC de uno de los autores de este sitio dedicado a ayudar a las personas con TOC y a los que convivimos con ellos."
+        subtitle="Olivia es el nombre del TOC de una de las autoras de este asombroso sitio dedicado a ayudar a las personas con TOC y a los que convivimos con ellos."
         link="https://www.tamingolivia.com/"
         icon="location-marker"
         tag="Inglés"

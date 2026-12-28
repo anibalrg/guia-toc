@@ -18,7 +18,12 @@ En España, en el caso de la sanidad pública, se debe acudir primero a la atenc
 )
 ## ¿Cómo se valora el TOC?
 
-Los psicólogos, mediante entrevistas, determinan la gravedad del TOC en función de diversos factores principalmente: la **severidad**, cómo de grave es; si existe otros trastornos simultáneamente (**comorbilidad**); tratamientos anteriores; antecedentes familiares; aceptación del problema; motivación para enfrentar la terapia; etc. En función del resultado, pueden derivar al psiquiatra, que la medicación 
+Los psicólogos, mediante entrevistas, determinan la gravedad del TOC en función de diversos factores principalmente: la **severidad**, cómo de grave es; si existe otros trastornos simultáneamente (**comorbilidad**); tratamientos anteriores; antecedentes familiares; aceptación del problema; motivación para enfrentar la terapia; etc. 
+
+Para su diagnóstico debe cumplirse que consuma mucho tiempo diario, cause mucho malestar, o deteriore la vida en cualquier aspecto: familiar, social, educativo, laboral… 
+
+En función del resultado, pueden derivar al psiquiatra, que la prescribirá la medicación adecuada, generalmente psicofármacos del tipo antidepresivos.
+
 
 ### Severidad
 
@@ -30,6 +35,7 @@ Los psicólogos y psiquiatras valoran la gravedad del TOC en función de la seve
     * el **malestar** que provocan las obsesiones;
     * la capacidad de **resistencia** contra las obsesiones: se esfuerza por detenerlas, ignorarlas, caer en ellas...;
     * la capacidad de **control** para sobrellevar los síntomas.
+
 
 ### Comorbilidad
 
