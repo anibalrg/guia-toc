@@ -8,13 +8,15 @@ weight: 1
 
 Las personas con trastorno obsesivo-compulsivo (TOC) pueden tener **obsesiones**, que causan un gran malestar emocional, **compulsiones** que, a menudo, tratan de **neutralizarlo**, o ambas cosas.
 
-Las obsesiones y compulsiones que experimenta una persona con TOC pueden variar con el tiempo.
+Aunque está considerado por la {{< term OMS >}} como uno de los trastornos mentales más inhabilitantes, sigue siendo un gran desconocido, más allá de los tópicos refeljados en películas, series u obras de teatro. 
 
-Aunque los síntomas pueden comenzar en cualquier momento de la vida, es común que empiezen entre la niñez tardía, alredor de los 10 años, y la edad adulta temprana.
+Hasta hace unos años, el TOC se consideraba dentro de los trastornos de ansiedad por las guías de psiquiatría, ya que muchas personas con TOC sufren también ansiedad. Actualmente se considera una categoría independiente junto a otros trastornos  formando el espectro obsesivo-compulsivo[^espectro-toc].
 
-Aunque está considerado por la {{< term OMS >}} como uno de los trastornos mentales más inhabilitantes, sigue siendo un gran desconocido. Hasta hace unos años, el TOC se consideraba dentro de los trastornos de ansiedad por las guías de psiquiatría, ya que muchas personas con TOC sufren también ansiedad. Actualmente se considera una categoría independiente junto a otros trastornos de su espectro[^espectro].
+Tanto la temática de las obsesiones como las compulsiones que experimenta una persona con TOC suelen variar con el tiempo y no siempre las compulsiones están realacionadas con las obsesiones.
 
-[^espectro]: El *Trastorno obsesivo-compulsivo y relacionados*, también llamado *espectro obsesivo-compulsivo*, es una categoría de trastornos que comparten similitudes con el TOC, pero no son formas de TOC. Anteriormente, algunos eran trastornos de ansiedad y otros de control de impulsos. Las dos principales guías psiquiátricas: DSM-5 (*Diagnostic and Statistical Manual of Mental Disorders*, *American Psychitric Association*) y  CIE 11 (Clasificación Internacional de Enfermedades, OMS) coinciden en los siguientes, pero difieren en otros:
+Los síntomas pueden comenzar en cualquier momento de la vida, pero es común que empiezen entre la niñez tardía, alredor de los 10 años, y la edad adulta temprana.
+
+[^espectro-toc]: El *Trastorno obsesivo-compulsivo y relacionados*, también llamado *espectro obsesivo-compulsivo*, es una categoría de trastornos que comparten similitudes con el TOC, pero no son formas de TOC. Anteriormente, algunos eran trastornos de ansiedad y otros de control de impulsos. Las dos principales guías psiquiátricas: DSM-5 (*Diagnostic and Statistical Manual of Mental Disorders*, *American Psychitric Association*) y  CIE 11 (Clasificación Internacional de Enfermedades, OMS) coinciden en los siguientes:
     * **TOC**
     * **Trastorno Dismórfico Corporal** (TDC). Obsesión por los defectos percibidos de la apariencia  física que conducen a comportamientos repetitivos como mirarse en el espejo. 
     * **Trastorno de Acumulación**. Aunque diferente al Síndrome de Diógenes, comparte la dificultad para deshacerse de posesiones.
@@ -26,9 +28,9 @@ Aunque está considerado por la {{< term OMS >}} como uno de los trastornos ment
 
 Las obsesiones son **pensamientos intrusivos** —dudas, ideas, imágenes, impulsos, sensaciones—, repetitivos, persistentes, no deseados, que generan malestar en forma de  miedo, asco, culpa, vergüenza, ansiedad…
 
-Estos pensamientos suelen ser **egodistónicos**, es decir, se experimentan como ajenos, no deseados o incompatibles con la propia imagen o valores. De hecho, **algunas personas con TOC suelen obsesionarse precisamente con aquello que más les importa**. Por ejemplo, una persona con TOC, con un gran sentido de la responsabilidad y que tenga que manejar dinero, podría obsesionarse con equivocarse y perjudicar a alguien, o pensar que se queda con dinero sin darse cuenta. A menudo, las obsesiones están relacionadas con la preocupación o el miedo a sufrir un daño, a causarlo, o a que el daño lo sufran seres queridos u otras personas, pero las temáticas son innumerables.
+Estos pensamientos suelen ser **egodistónicos**, es decir, se experimentan como ajenos, no deseados o incompatibles con la propia imagen o valores. De hecho, **algunas personas con TOC suelen obsesionarse precisamente con aquello que más les importa**. Por ejemplo, una persona con TOC, con un gran sentido de la responsabilidad y que tenga que manejar dinero, podría obsesionarse con no equivocarse y perjudicar a alguien, o pensar que se queda con dinero sin darse cuenta. A menudo, las obsesiones están relacionadas con la preocupación o el miedo a sufrir un daño, a causarlo, o a que el daño lo sufran seres queridos u otras personas, pero las temáticas son innumerables.
 
-Estudios y revisiones indican que los pensamientos intrusivos son muy comunes en la población general. El problema es que el TOC hace que se interpreten como muy peligrosos e importantes[^pensamientos-intrusivos].
+Los pensamientos intrusivos son muy comunes en la población general. El problema es que el TOC hace que se interpreten como muy peligrosos e importantes[^pensamientos-intrusivos].
 
 Al malestar causado por las obsesiones, algunas personas con TOC añaden la frustración, sensación de incomprensión y vergüenza por ser conscientes de que sus miedos y dudas son irracionales, exagerados o poco razonables: «sé que esto no tiene sentido, pero ¿y si…?».
 
@@ -124,7 +126,7 @@ Los síntomas del TOC pueden desarrollarse gradualmente y desaparecr o empeorar 
 
 ### Características psicológicas
 
-Algunas personas con TOC comparten algunos rasgos de personalidad[^rasgos] y patrones de pensamiento. Aunque **ninguno de ellos es exclusivo del TOC ni permite su diagnóstico**, las investigaciones han encontrado que pueden actuar como factores de vulnerabilidad para su desarrollo.
+Algunas personas con TOC comparten rasgos de personalidad[^rasgos] y patrones de pensamiento. Aunque **ninguno de ellos es exclusivo del TOC ni permite su diagnóstico**, las investigaciones han encontrado que pueden actuar como factores de vulnerabilidad para su desarrollo.
 
 * **intolerancia a la incertidumbre**;
 * **mayor sensibilidad emocional**: especialmente a la culpa, al error o a las amenazas;
@@ -147,9 +149,9 @@ Algunas personas con TOC comparten algunos rasgos de personalidad[^rasgos] y pat
 
 ### Consecuencias del TOC en la personalidad
 
-Una vez que el TOC se desarrolla, obviamente, afectará a cómo la persona interpreta sus pensamientos y sus decisiones. Si muchos de los pensamientos son amenazas que generan sensaciones muy desagradables y cada decisión genera dudas, la autoestima puede acaba resintiéndose. No porque la persona cambie, sino porque el trastorno le hará cuestionarse quién es y si puede fiarse de sí misma.
+Una vez que el TOC se desarrolla, obviamente, afecta a cómo la persona interpreta sus pensamientos y sus decisiones. Si muchos de los pensamientos son amenazas que generan sensaciones muy desagradables y cada decisión genera dudas, la autoestima puede acaba resintiéndose. No porque la persona cambie, sino porque el trastorno le hará cuestionarse quién es y si puede fiarse de sí misma.
 
-Como hemos visto, las personas con TOC tienen pensamientos que generan mucho miedo, asco, vergüenza o culpa porque su cerebro les otorga gran importancia, aunque después, puedan ser conscientes de que son absurdos. Igualmente, el sentir la necesidad de realizar ciertas acciones para disminuir el malestar o la ansiedad y no poder resistirse, a la larga, suele afectar a la autoestima y a la confianza.
+Como hemos visto, las personas con TOC pueden pensamientos que generan mucho miedo, asco, vergüenza o culpa porque su cerebro les otorga gran importancia, aunque después, puedan ser conscientes de que son absurdos. Igualmente, el sentir la necesidad de realizar ciertas acciones para disminuir el malestar o la ansiedad y no poder resistirse, a la larga, suele afectar a la autoestima y a la confianza.
 
 El TOC es conocido desde antiguo como **la enfermedad de la duda**. La persona con TOC puede buscar constantemente la certeza, y en el mundo hay muy pocas, así que la consecuencia es dudar constantemente de su criterio, haciendo muy complicado confiar en sí misma. 
 
